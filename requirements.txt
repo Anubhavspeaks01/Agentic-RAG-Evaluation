@@ -1,0 +1,9 @@
+google-genai
+faiss-cpu
+pandas
+rouge-score
+langchain-text-splitters
+pydantic
+PyPDF2
+numpy
+python-dotenv
