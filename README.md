@@ -1,3 +1,5 @@
+#Video Link Drive : https://drive.google.com/file/d/1uQTksJph0JMuHMovg1A8syYwJvNoOnvW/view?usp=sharing
+
 # Agentic RAG System for AI Regulation
 
 This project implements an Agentic RAG system that evaluates queries across AI regulation documents. It leverages a rigorous functional approach, explicitly rejecting opaque `LangChain` agents in favor of a traceable, inspectable `Coordinator` pipeline.
